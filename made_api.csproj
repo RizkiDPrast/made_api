@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Migrations\20220123080326_addOnsite.cs" />
+    <Compile Remove="Migrations\20220123080326_addOnsite.Designer.cs" />
+    <Compile Remove="Migrations\20230815044339_transactionDatas.cs" />
+    <Compile Remove="Migrations\20230815044339_transactionDatas.Designer.cs" />
+    <Compile Remove="Migrations\20230902193444_triggers.cs" />
+    <Compile Remove="Migrations\20230902193444_triggers.Designer.cs" />
+    <Compile Remove="Migrations\20230902194859_triggers.cs" />
+    <Compile Remove="Migrations\20230902194859_triggers.Designer.cs" />
+    <Compile Remove="Migrations\20230915221315_a.cs" />
+    <Compile Remove="Migrations\20230915221315_a.Designer.cs" />
+    <Compile Remove="Migrations\20230916082821_notification.cs" />
+    <Compile Remove="Migrations\20230916082821_notification.Designer.cs" />
+    <Compile Remove="Migrations\20231014000725_signalementActions.cs" />
+    <Compile Remove="Migrations\20231014000725_signalementActions.Designer.cs" />
+    <Compile Remove="Migrations\20231014001331_signalementActions.cs" />
+    <Compile Remove="Migrations\20231014001331_signalementActions.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="5.6.3" />
+    <PackageReference Include="ClosedXML" Version="0.95.4" />
+    <PackageReference Include="Hangfire.AspNetCore" Version="1.7.24" />
+    <PackageReference Include="Hangfire.MySqlStorage" Version="2.0.3" />
+    <PackageReference Include="mailkit" Version="2.13.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="3.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="3.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" Version="3.1.17" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="3.1.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="3.1.1" />
+    <PackageReference Include="MySql.EntityFrameworkCore" Version="3.1.10+m8.0.23" />
+    <PackageReference Include="MySqlConnector" Version="1.3.9" />
+    <PackageReference Include="NLog" Version="4.7.10" />
+    <PackageReference Include="NLog.Extensions.Logging" Version="1.7.2" />
+    <PackageReference Include="NLog.Web.AspNetCore" Version="4.12.0" />
+    <PackageReference Include="System.Linq.Dynamic.Core" Version="1.2.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Files\spa\" />
+  </ItemGroup>
+
+</Project>
